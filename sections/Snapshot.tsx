@@ -175,7 +175,7 @@ export default function Snapshot() {
           * Goyal Mohta&apos;s screenshot shows &ldquo;Results from 15 campaigns&rdquo; but no total
           row; the 737,695 impressions are the sum of its seven visible campaign rows and are
           excluded from the totals above. Aggregates add six accounts&apos; total rows from Meta Ads
-          Manager (Feb 2025 – Sep 2026 windows as shown per row) and will double-count any period
+          Manager (Feb 2025 – Jul 2026 windows, as shown per row) and will double-count any period
           in which two accounts advertised the same brand. &ldquo;Verified ad spend&rdquo; means
           the total row in the account screenshot — nothing here is modelled or extrapolated.
         </p>
