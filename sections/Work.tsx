@@ -22,7 +22,7 @@ export default function Work() {
     <section className="sec ink" id="work" aria-label="Selected work">
       <div className="wrap">
         <SectionHead
-          num="04"
+          num="05"
           label="Selected work"
           title={
             <>

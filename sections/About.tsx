@@ -27,14 +27,15 @@ export default function About() {
         <div className="about-grid">
           <Reveal>
             <div>
-              <div className="plate">
+              <div className="plate-stage">
+                <div className="plate">
                 {hasPortrait ? (
                   <Image
                     src="/images/neenad.jpg"
                     alt={`Portrait of ${site.name}`}
                     fill
                     sizes="(max-width: 1023px) 360px, 440px"
-                    style={{ objectFit: "cover" }}
+                    style={{ objectFit: "cover", objectPosition: "50% 22%" }}
                     priority={false}
                   />
                 ) : (
@@ -43,14 +44,19 @@ export default function About() {
                   </span>
                 )}
                 <div className="plate-tag">
-                  <span>{site.initials} · Portrait</span>
+                  <span>{site.initials}</span>
                   <span>Nagpur, IN</span>
+                </div>
                 </div>
               </div>
               <div className="plate-cap">
                 <span>{site.name}</span>
                 <span>3.7 yrs · Performance &amp; social</span>
               </div>
+              <p className="plate-now">
+                <span className="dot" aria-hidden="true" />
+                Currently — Digital Marketing Executive, Shells Advertising
+              </p>
             </div>
           </Reveal>
 

@@ -37,7 +37,7 @@ export const site = {
   about: {
     paragraphs: [
       "I'm a digital marketing professional focused on building strategies that connect creative execution with measurable business outcomes.",
-      "My experience spans performance marketing, ecommerce growth, lead generation, social media management, and brand development — across 20+ active Meta and Google accounts in India, the US and the UK.",
+      "My experience spans performance marketing, ecommerce growth, lead generation, social media management, and brand development — across 20+ active Meta and Google accounts in India, the US and the UK, and creator campaigns with 300+ influencers globally and locally.",
       "I believe successful marketing isn't just about generating impressions, clicks, or leads. It's about understanding the customer journey, identifying growth opportunities, improving conversion rates, and making every marketing investment more accountable.",
     ],
     capabilities: [

@@ -37,7 +37,7 @@ npm run typecheck  # tsc --noEmit
 
 | Route | What it is |
 | --- | --- |
-| `/` | Home: Hero, Trust marquee, Performance snapshot + account ledger, About + experience, Services (interactive), Selected work explorer, Social portfolio (filterable), Expertise, Process, Contact |
+| `/` | Home: Hero with portrait poster + rotating badge, lime kinetic ticker, Trust marquee, Performance snapshot (signal panel + account ledger), About with portrait + experience, Services (interactive), 300+ creators band (lime), Selected work explorer, Social portfolio (filterable), Expertise, Process, Contact |
 | `/work` | All seven case files as an editorial grid |
 | `/work/[slug]` | Full case file: objective, challenge, strategy, execution, optimisation, results table, screenshot gallery with lightbox, takeaway, next case |
 | `/opengraph-image` | Build-time 1200×630 social card |
@@ -59,7 +59,7 @@ Everything editable lives in data files — no component surgery required.
 
 ### Common edits
 
-- **Profile photo:** save a portrait (4:5, ~1200×1500) as `public/images/neenad.jpg`. The monogram plate on the About section is replaced automatically.
+- **Portrait:** the photo lives at `public/images/neenad.jpg` (1200×1500, 4:5) and is used in the hero poster and the About plate. Replace that file to update both; the About plate falls back to an "NZ" monogram automatically if the file is missing.
 - **LinkedIn / Instagram:** add the URLs to `socials` in `data/site.ts`. Entries with an empty `href` are skipped everywhere (hero, contact, footer) so there are no dead links.
 - **Testimonials:** add genuine, attributable entries (`quote`, `name`, `role`, optional `source`) to `data/testimonials.ts`. The section is hidden while the array is empty and appears automatically once it has entries.
 - **Creative gallery:** drop images into `public/creatives/`, list them in `data/creatives.ts` (`src`, `title`, `category`, `brand`, `width`, `height`). The section stays hidden while the list is empty; when populated it renders a filterable masonry with the same lightbox.
@@ -99,12 +99,18 @@ Known source quirks left visible on purpose:
 - Ads Manager does not sum mixed result types, so campaign-level lead totals ("3,926 leads", "502 leads", "732 leads", "187 leads") are arithmetic additions of the visible rows and are labelled as such.
 - Goyal Mohta's total row is cut off in the capture; its case file reports only the seven visible campaigns and is excluded from the aggregate.
 
+### Client-stated claims (not screenshot-backed)
+
+- **300+ influencers worked with, globally and locally** — stated by Neenad for this update. It appears in the hero sticker and rotating badge, the lime ticker, the snapshot counter (`data/stats.ts`), the `04` Creators band (`sections/Creators.tsx`), the Influencer Marketing service (`data/services.ts`), the About copy (`data/site.ts`), the page metadata and the OG card. Update those places if the wording ever changes.
+- **12 brands on the roster** lives in the snapshot ledger header: the 11 client-list brands plus RCP Infratech × VIP. Bajaj PEB and Goyal Mohta are separate ad-account case files.
+- **Darzata outcomes** (15+ influencers coordinated, Instagram followers +100% in three months, engagement +25%) come from Neenad's own résumé for his Social Media Manager role (Mar–Oct 2023).
+
 ## Design system (quick reference)
 
 - Palette: ink `#0a0b0d`, paper `#f2efe7`, signal lime `#d7f94b`; hairlines at 8–17% opacity. No purple gradients, no glassmorphism, no rounded card stacks.
 - Type: Instrument Serif for display/editorial headings (with italic used as the accent voice), Inter Tight for UI/body, JetBrains Mono for labels and numerals.
-- Rhythm: alternating ink/paper bands with oversized section numerals, a typographic marquee of client names (no invented logos), a ledger-style data table and a dashboard panel built from real CPL values.
-- Motion: scroll reveals, count-up metrics, marquee, hero bar chart hover, line-drawn lightbox, page intro curtain (once per session). Everything respects `prefers-reduced-motion`.
+- Rhythm: alternating ink / paper / lime bands — hero portrait poster with lime offset frame and rotating badge, a lime kinetic ticker, oversized ghost section numerals, a typographic marquee of client names (no invented logos), a dark "signal" panel holding the real CPL chart, a lime `300+` creators band with a 112-dot matrix, and a ledger-style data table.
+- Motion: scroll reveals, count-up metrics, lime ticker + client marquee, rotating hero badge, dot-matrix pulse, hero chart hover, line-drawn lightbox, page intro curtain (once per session). Everything respects `prefers-reduced-motion`.
 - Accessibility: skip link, semantic landmarks, focus-visible outlines, aria state on tabs/filters/accordions, keyboard support for lightbox (Esc/←/→) and case tabs (↑↓←→), 4.5:1+ contrast for body copy, 44px mobile menu targets.
 
 ## Deploy
@@ -120,14 +126,15 @@ Vercel project is linked to `Neenad123/neenad-portfolio`; every push to `main` b
 ```
 app/                  routes, layout, globals.css, api/contact, opengraph-image, sitemap, robots, icon
 components/           Nav, Footer, Intro, ScrollProgress, Reveal, Counter, HeroChart, Marquee,
-                      SectionHead, ScreenshotGallery (+ Lightbox portal), ServiceExplorer,
-                      WorkExplorer, SocialDirectory, ProcessSteps, ContactForm, CaseCard
-sections/             Hero, Trust, Snapshot, About, Services, Work, Social, Expertise, Process,
-                      Testimonials (hidden), Creatives (hidden), Contact
+                      Ticker, DotMatrix, SectionHead, ScreenshotGallery (+ Lightbox portal),
+                      ServiceExplorer, WorkExplorer, SocialDirectory, ProcessSteps, ContactForm,
+                      CaseCard
+sections/             Hero, Trust, Snapshot, About, Services, Creators, Work, Social, Expertise,
+                      Process, Testimonials (hidden), Creatives (hidden), Contact
 case-studies/         types.ts + seven case files + index.ts
 data/                 site.ts, services.ts, stats.ts, social.ts, testimonials.ts, creatives.ts
 public/case-studies/  unedited Ads Manager screenshots
-public/images/        add neenad.jpg here
+public/images/        neenad.jpg — hero poster + About plate (1200×1500)
 public/social-media/  (reserved for social creatives)
 public/creatives/     add creative gallery images here
 public/references/    (reserved for design references)

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import SectionHead from "@/components/SectionHead";
 import Counter from "@/components/Counter";
+import HeroChart from "@/components/HeroChart";
 import Reveal from "@/components/Reveal";
 import {
   ledgerRows,
@@ -45,10 +46,49 @@ export default function Snapshot() {
           </div>
         </Reveal>
 
+        <div className="signal">
+          <div className="signal-copy">
+            <p className="label">
+              <span className="num">↳</span>
+              <span className="bar" aria-hidden="true" />
+              <span>Reading the spread</span>
+            </p>
+            <h3 className="signal-title">
+              A cost-per-lead range is a <em>funding map</em>, not a failure.
+            </h3>
+            <p className="signal-text">
+              Nine Bharat Furnitures campaigns, one year, one objective. The sofa campaign returned
+              1,647 leads at ₹48.29; three dining campaigns sat between ₹102 and ₹142. Same
+              account, same algorithm — the gap is the offer and the creative.
+            </p>
+            <div className="signal-facts">
+              <div>
+                <b>9</b>
+                <span>campaigns</span>
+              </div>
+              <div>
+                <b>3,926</b>
+                <span>leads</span>
+              </div>
+              <div>
+                <b>₹48.29</b>
+                <span>best CPL</span>
+              </div>
+              <div>
+                <b>₹148.35</b>
+                <span>highest CPL</span>
+              </div>
+            </div>
+          </div>
+          <div className="signal-card">
+            <HeroChart />
+          </div>
+        </div>
+
         <div className="ledger-head">
           <h3 className="ledger-title">The accounts, at a glance</h3>
           <span className="label" style={{ color: "var(--muted-l)" }}>
-            As shown in Ads Manager — not modelled
+            12 brands · as shown in Ads Manager
           </span>
         </div>
 

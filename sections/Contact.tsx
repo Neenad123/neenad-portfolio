@@ -10,7 +10,7 @@ export default function Contact() {
       <div className="wrap contact-grid">
         <div>
           <p className="label">
-            <span className="num">08</span>
+            <span className="num">09</span>
             <span className="bar" aria-hidden="true" />
             <span>Contact</span>
           </p>

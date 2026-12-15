@@ -133,12 +133,12 @@ export default async function OpengraphImage() {
             color: "rgba(242,239,231,0.82)",
           }}
         >
-          <div style={{ display: "flex", gap: 34 }}>
-            <span>INR 33.3L+ verified ad spend</span>
+          <div style={{ display: "flex", gap: 26 }}>
+            <span>INR 33.3L+ ad spend</span>
             <span style={{ color: "#d7f94b" }}>·</span>
             <span>110M+ impressions</span>
             <span style={{ color: "#d7f94b" }}>·</span>
-            <span>7 case files</span>
+            <span>300+ influencers</span>
           </div>
           <div style={{ color: "#d7f94b" }}>Performance marketing</div>
         </div>

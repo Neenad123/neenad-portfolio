@@ -7,7 +7,7 @@ export default function Expertise() {
     <section className="sec ink" id="expertise" aria-label="Expertise">
       <div className="wrap">
         <SectionHead
-          num="06"
+          num="07"
           label="Strategy &amp; stack"
           title={
             <>

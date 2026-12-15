@@ -45,10 +45,11 @@ export const snapshotMetrics: SnapshotMetric[] = [
     note: "Same six accounts · unedited screenshots",
   },
   {
-    value: 12,
+    value: 300,
+    suffix: "+",
     decimals: 0,
-    label: "Brands on the roster",
-    note: "11 social clients + RCP Infratech × VIP",
+    label: "Influencers worked with",
+    note: "Global & local creator campaigns",
   },
   {
     value: 48.29,

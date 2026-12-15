@@ -7,7 +7,7 @@ export default function Social() {
     <section className="sec paper" id="social" aria-label="Social media portfolio">
       <div className="wrap">
         <SectionHead
-          num="05"
+          num="06"
           label="Social media portfolio"
           title={
             <>

@@ -76,10 +76,14 @@ export default function ServiceExplorer() {
                         ))}
                       </ul>
                       {s.proof ? (
-                        <Link href={`/work/${s.proof.slug}`} className="arrow-link svc-proof">
-                          Proof: {s.proof.label}
-                          <ArrowUpRight size={14} aria-hidden="true" />
-                        </Link>
+                        s.proof.slug ? (
+                          <Link href={`/work/${s.proof.slug}`} className="arrow-link svc-proof">
+                            Proof: {s.proof.label}
+                            <ArrowUpRight size={14} aria-hidden="true" />
+                          </Link>
+                        ) : (
+                          <span className="svc-proof-text">{s.proof.label}</span>
+                        )
                       ) : null}
                     </div>
                     <div className="svc-icon" aria-hidden="true">

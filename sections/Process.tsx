@@ -7,7 +7,7 @@ export default function Process() {
     <section className="sec paper" id="process" aria-label="Work process">
       <div className="wrap">
         <SectionHead
-          num="07"
+          num="08"
           label="How I work"
           title={
             <>

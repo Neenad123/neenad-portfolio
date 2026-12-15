@@ -1,7 +1,6 @@
+import Image from "next/image";
 import { ArrowDown, ArrowUpRight } from "lucide-react";
-import HeroChart from "@/components/HeroChart";
 import { site, whatsappHref } from "@/data/site";
-import { ledgerTotals } from "@/data/stats";
 
 export default function Hero() {
   const socials = site.socials.filter((s) => s.href);
@@ -17,6 +16,12 @@ export default function Hero() {
             </span>
             <span>{site.location}</span>
           </div>
+
+          <p className="hero-byline">
+            <b>{site.name}</b>
+            <i aria-hidden="true" />
+            <span>Senior Digital Marketing Manager · Performance Marketing Specialist</span>
+          </p>
 
           <h1 className="hero-h1">
             Turning
@@ -55,43 +60,50 @@ export default function Hero() {
           </div>
         </div>
 
-        <aside className="hero-panel" aria-label="Verified performance ledger">
-          <div className="hero-panel-top">
-            <span>Ledger 01 · Meta Ads Manager</span>
-            <span className="hist">
-              <span className="dot" style={{ animation: "none", boxShadow: "none" }} aria-hidden="true" />
-              Verified
+        <div className="hero-visual">
+          <div className="hero-poster">
+            <span className="hero-poster-back" aria-hidden="true" />
+            <div className="hero-poster-img">
+              <Image
+                src="/images/neenad.jpg"
+                alt="Portrait of Neenad Zulkanthiwar, performance marketing specialist"
+                fill
+                priority
+                sizes="(max-width: 1023px) 70vw, 430px"
+                style={{ objectFit: "cover", objectPosition: "50% 22%" }}
+              />
+            </div>
+          </div>
+
+          <div className="hero-orbit" aria-hidden="true">
+            <svg viewBox="0 0 120 120">
+              <defs>
+                <path
+                  id="orbit-path"
+                  d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"
+                />
+              </defs>
+              <text>
+                <textPath href="#orbit-path">
+                  PERFORMANCE MARKETING · 300+ CREATORS ·
+                </textPath>
+              </text>
+            </svg>
+            <span className="hero-orbit-core">
+              <ArrowUpRight size={18} strokeWidth={1.9} aria-hidden="true" />
             </span>
           </div>
 
-          <div className="hero-big">₹33.3L+</div>
-          <p className="hero-panel-cap">
-            tracked ad spend across {ledgerTotals.accountsWithTotals} accounts — read from Ads Manager
-            total rows, not estimated.
-          </p>
-
-          <HeroChart />
-
-          <div className="hero-panel-list">
-            <div>
-              <span>Impressions delivered</span>
-              <span>110.9M+</span>
-            </div>
-            <div>
-              <span>Ad accounts in the case files</span>
-              <span>07</span>
-            </div>
-            <div>
-              <span>Best cost per lead</span>
-              <span>₹48.29</span>
-            </div>
+          <div className="hero-sticker">
+            <b>300+</b>
+            <span>influencers worked with — global &amp; local</span>
           </div>
 
-          <a href="#snapshot" className="hero-panel-link">
-            See the proof
-            <ArrowDown size={13} aria-hidden="true" />
-          </a>
-        </aside>
+          <div className="hero-caption">
+            <span>{site.name}</span>
+            <span>Nagpur, India · 2026</span>
+          </div>
+        </div>
       </div>
 
       <div className="wrap">

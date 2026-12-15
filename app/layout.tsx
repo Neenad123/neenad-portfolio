@@ -12,7 +12,7 @@ import { site } from "@/data/site";
 
 const title = `${site.name} — Performance Marketing & Growth`;
 const description =
-  "Performance marketing specialist in Nagpur, India. ₹33.3L+ verified Meta ad spend, 110M+ impressions and seven case files across D2C ecommerce, real estate, retail and education.";
+  "Performance marketing specialist in Nagpur, India. ₹33.3L+ verified Meta ad spend, 110M+ impressions, 300+ influencers worked with globally and locally, and seven screenshot-backed case files across D2C ecommerce, real estate, retail and education.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),

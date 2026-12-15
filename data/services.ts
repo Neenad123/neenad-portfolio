@@ -7,7 +7,7 @@ export type Service = {
   deliverables: string[];
   icon: string;
   /** Optional slug of a case file that proves this service */
-  proof?: { label: string; slug: string };
+  proof?: { label: string; slug?: string };
 };
 
 export const services: Service[] = [
@@ -110,7 +110,7 @@ export const services: Service[] = [
     title: "Influencer Marketing",
     short: "Creator partnerships chosen for audience fit, not follower count alone.",
     description:
-      "Influencer identification, campaign planning, creator coordination, promotional strategy, and campaign performance analysis.",
+      "Influencer identification, campaign planning, creator coordination, promotional strategy, and campaign performance analysis — 300+ creators worked with across global and local markets.",
     deliverables: [
       "Creator shortlisting and outreach",
       "Campaign briefs and timelines",
@@ -118,6 +118,7 @@ export const services: Service[] = [
       "Performance analysis",
     ],
     icon: "Users",
+    proof: { label: "300+ influencers worked with — global & local" },
   },
   {
     id: "ecommerce-growth",
