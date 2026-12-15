@@ -90,7 +90,7 @@ export default function Hero() {
               </text>
             </svg>
             <span className="hero-orbit-core">
-              <ArrowUpRight size={18} strokeWidth={1.9} aria-hidden="true" />
+              NZ
             </span>
           </div>
 
